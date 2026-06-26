@@ -1,0 +1,26 @@
+{
+  "name": "1pass-secret-transfer",
+  "version": "0.1.0",
+  "description": "Tiny one-time secret/file handoff over a Tailscale tailnet.",
+  "type": "module",
+  "bin": {
+    "1pass-secret-transfer": "./bin/1pass-secret-transfer.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ralphkrauss/1pass-secret-transfer.git"
+  },
+  "keywords": [
+    "tailscale",
+    "tailnet",
+    "secret-transfer",
+    "one-time"
+  ],
+  "license": "MIT"
+}
